@@ -17,9 +17,9 @@ QGIS Cyprus gathers the Cypriot QGIS community of users and developers, spreadin
 
 ## Our History
 
-QGIS Cyprus was founded in 2019 by Marios Kyriakou, who initiated the establishment of a national QGIS community in Cyprus and created its initial public presence. Following the establishment of the initiative, George Christou played a key role in its early development by bringing together members of the Cyprus geospatial community and supporting the formation of its initial organisational structure. In 2019, the community also prepared a constitution and established a founding membership and initial organisational committee as part of an effort to register QGIS Cyprus as a scientific association in Cyprus. Although the registration was not completed, this process established the initial community and governance structure of QGIS Cyprus.
+QGIS Cyprus was founded in 2018 by Marios Kyriakou, who initiated the establishment of a national QGIS community in Cyprus and created its initial public presence. Following the establishment of the initiative, George Christou played a key role in its early development by bringing together members of the Cyprus geospatial community and supporting the formation of its initial organisational structure. In 2019, the community also prepared a constitution and established a founding membership and initial organisational committee as part of an effort to register QGIS Cyprus as a scientific association in Cyprus. Although the registration was not completed, this process established the initial community and governance structure of QGIS Cyprus.
 
-The community has maintained a public social-media presence since 2019, sharing QGIS-related news, activities, resources and events. QGIS Cyprus is now seeking official recognition by the QGIS Project Steering Committee (PSC) as the country-level QGIS User Group for Cyprus.
+The community has maintained a public social-media presence since 2018, sharing QGIS-related news, activities, resources and events. In September 2026, QGIS Cyprus was officially recognised by the QGIS project as the country-level QGIS User Group for Cyprus.
 
 ### Initial Organisational Committee (2019)
 
@@ -78,7 +78,7 @@ This is the current, active Coordinating Committee:
 {{< rich-content-end >}}
 {{< rich-box-end >}}
 
-No company, university, public authority, organisation or individual exercises exclusive control over QGIS Cyprus. Following official recognition, active members will democratically nominate a QGIS.ORG Voting Member Representative on behalf of Cyprus.
+No company, university, public authority, organisation or individual exercises exclusive control over QGIS Cyprus. As an officially recognised user group, its active members democratically nominate a QGIS.ORG Voting Member Representative on behalf of Cyprus.
 
 ### Honorary Members
 
@@ -86,7 +86,7 @@ QGIS Cyprus may recognise individuals as Honorary Members in acknowledgement of 
 
 Honorary membership is a recognition of contribution and does not constitute an elected office or confer executive authority within the Coordinating Committee. Honorary Members may continue to support and advise the community and participate in its activities.
 
-*No Honorary Members have been named yet.*
+- **Demetris Eliades**, who introduced Marios Kyriakou, the founder of QGIS Cyprus, to QGIS in 2013
 
 ## Our Community
 
@@ -123,6 +123,6 @@ You can also help with the running of the user group by volunteering for one of 
 
 ## Affiliations
 
-QGIS Cyprus has applied for recognition as an official country-level QGIS User Group by the [QGIS Project](https://qgis.org) Steering Committee. Learn more about QGIS User Groups [here](https://qgis.org/community/groups/).
+QGIS Cyprus has been the official country-level QGIS User Group for Cyprus, recognised by the [QGIS project](https://qgis.org), since September 2026. Learn more about QGIS User Groups [here](https://qgis.org/community/groups/).
 
 {{< content-end >}}
