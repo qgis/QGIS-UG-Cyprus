@@ -6,6 +6,7 @@ description: "On 27 November 2026, QGIS Cyprus presented its history, committee,
 date: 2026-11-27
 draft: false
 thumbnail: "/img/qgis-open-day-2026-cyprus-user-group.jpg"
+og_image: "/img/qgis-open-day-2026-social.jpg"
 ---
 
 {{< content-start >}}
